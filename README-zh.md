@@ -1,5 +1,11 @@
 # 标签音乐
 
+> [!IMPORTANT]
+> **本仓库已归档，不再维护。**
+> 它的安卓原生重写版 **TagTunes**（Kotlin + Jetpack Compose）在
+> **[Linnnnnn42/TagTunesA](https://github.com/Linnnnnn42/TagTunesA)** 继续开发，可以在那里下载
+> [最新版本](https://github.com/Linnnnnn42/TagTunesA/releases/latest)。
+
 一个基于标签的音乐播放器，使用 React Native 和 Expo 构建
 
 其他语言版本: [English](README.md), [中文](README-zh.md).

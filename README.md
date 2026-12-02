@@ -1,5 +1,11 @@
 # Tag Music Player
 
+> [!IMPORTANT]
+> **This repository is archived and no longer maintained.**
+> Its native Android rewrite, **TagTunes** (Kotlin and Jetpack Compose), lives on at
+> **[Linnnnnn42/TagTunesA](https://github.com/Linnnnnn42/TagTunesA)**: get the
+> [latest release](https://github.com/Linnnnnn42/TagTunesA/releases/latest) there.
+
 A music player application based on tags built with React Native and Expo.
 
 Read this in other languages: [English](README.md), [中文](README-zh.md).
